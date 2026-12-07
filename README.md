@@ -1,4 +1,5 @@
 # Smart Pizza Delivery App
-Developed a web-based Music Management Application with an intuitive interface for managing albums, musicians, and their relationships via CRUD operations.
-Implemented using Python Flask with HTML/CSS or .NET Framework with Windows Forms, integrating MySQL for efficient data handling.
-Tools Used: Python Flask, .NET Framework, MySQL, HTML, CSS.
+Developed Papa’s, a mobile app enhancing the pizza ordering experience with customizable options and seamless restaurant communication.
+Features include personalized accounts, multi-device login, and integrated support for direct assistance. Designed for accessibility and optimized for areas lacking major delivery platforms.
+Tools Used: Figma, UI/UX Design, Mobile App Development.
+
